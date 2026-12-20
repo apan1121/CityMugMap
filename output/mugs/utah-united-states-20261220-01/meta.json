@@ -1,0 +1,18 @@
+{
+    "id": "utah-united-states-20261220-01",
+    "type": "region",
+    "venue": "",
+    "google_maps_url": null,
+    "city_key": "utah-united-states",
+    "city": "Utah",
+    "country": "United States",
+    "display_name": "Utah",
+    "description": "A mug representing the state of Utah in the United States.",
+    "lat": 39.4225192,
+    "lng": -111.714358,
+    "source_image": "IMG_0602.jpeg",
+    "confidence": 0.95,
+    "taken_at": null,
+    "created_at": "2026-12-20T08:54:08+00:00",
+    "updated_at": "2026-12-20T08:54:08+00:00"
+}

@@ -9,9 +9,14 @@
     "place_name": "Kyoto",
     "google_maps_uri": "https://maps.google.com/?cid=13877311421361626429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "type": "city",
-    "summary_updated_at": "2026-11-24T08:47:07+00:00",
+    "summary_updated_at": "2026-12-20T08:37:56+00:00",
     "resolved_type": "city",
     "decision_source": "openai",
     "decision_confidence": 0.95,
-    "decision_reason": "Kyoto is a well-known city in Japan, recognized for its historical significance and cultural heritage."
+    "decision_reason": "Kyoto is a well-known city in Japan, recognized for its historical significance and cultural heritage.",
+    "summary": "Kyoto, located in central Japan's Kansai region, is renowned for its rich cultural heritage and historical significance. As the imperial capital for over a millennium, it boasts numerous temples, shrines, and traditional wooden houses. Visitors often explore iconic sites like the Fushimi Inari Shrine, famous for its thousands of vermilion torii gates, and the Kinkaku-ji, or Golden Pavilion, a Zen Buddhist temple covered in gold leaf. The city's well-preserved districts, such as Gion, offer glimpses into traditional tea houses and the chance to encounter geisha. Kyoto's annual festivals, like the Gion Matsuri, showcase its vibrant cultural traditions. The city's blend of ancient traditions and modern life provides a unique experience for travelers seeking to immerse themselves in Japan's cultural heart.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [],
+    "summary_generated_at": "2026-12-20T08:37:56+00:00"
 }

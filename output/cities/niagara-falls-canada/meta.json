@@ -8,7 +8,7 @@
     "place_id": "ChIJuU2C7F5E04kRiKK9VmHF0kY",
     "place_name": "Niagara Falls",
     "google_maps_uri": "https://maps.google.com/?cid=5103358349621961352&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "type": "attraction",
+    "type": "city",
     "summary_updated_at": "2026-11-24T08:47:27+00:00",
     "resolved_type": "attraction",
     "decision_source": "openai",

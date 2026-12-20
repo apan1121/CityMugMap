@@ -161,8 +161,31 @@ foreach ($files as $sourcePath) {
         ));
 
         logMessage($logPrefix, 'Step 3/7 Query geolocation and boundary from OpenStreetMap.');
-        $isStore    = ($analysis['type'] ?? 'city') === 'store';
-        $isCountry  = ($analysis['type'] ?? 'city') === 'country';
+        $analysisType = (string) ($analysis['type'] ?? 'city');
+        $analysisCity = trim((string) ($analysis['city'] ?? ''));
+        $analysisCountry = trim((string) ($analysis['country'] ?? ''));
+        // The model sometimes calls a state or province a country. A country
+        // mug uses the same value for city and country; a distinct city label
+        // with a parent country is a region candidate and must not use the
+        // country's centroid or boundary.
+        if (
+            $analysisType === 'country'
+            && $analysisCity !== ''
+            && strcasecmp($analysisCity, $analysisCountry) !== 0
+            && strtolower($analysisCountry) !== 'unknown'
+        ) {
+            $analysisType = 'region';
+            $analysis['type'] = 'region';
+            logMessage($logPrefix, sprintf(
+                'Country type has distinct region and country names ("%s", "%s"). Treating item as region data.',
+                $analysisCity,
+                $analysisCountry
+            ));
+        }
+
+        $isStore    = $analysisType === 'store';
+        $isCountry  = $analysisType === 'country';
+        $isRegion   = $analysisType === 'region';
         $venue      = trim((string) ($analysis['venue'] ?? ''));
         $overrideLat = isset($analysis['lat']) ? (float) $analysis['lat'] : null;
         $overrideLng = isset($analysis['lng']) ? (float) $analysis['lng'] : null;
@@ -172,6 +195,7 @@ foreach ($files as $sourcePath) {
         // data as well, so Nominatim does not resolve a same-named locality.
         if (
             !$isStore
+            && !$isRegion
             && !$isCountry
             && trim((string) ($analysis['city'] ?? '')) !== ''
             && strcasecmp(
@@ -209,6 +233,14 @@ foreach ($files as $sourcePath) {
                 $geoCountry !== '' ? $geoCountry : '(empty)'
             ));
             $geo = $geoService->lookupCountry($geoCountry);
+        } elseif ($isRegion) {
+            $geoCountry = normalizeLookupCountry((string) $analysis['country']);
+            logMessage($logPrefix, sprintf(
+                'Region geocode query: region="%s", country="%s"',
+                $analysis['city'],
+                $geoCountry !== '' ? $geoCountry : '(empty)'
+            ));
+            $geo = $geoService->lookupRegion($analysis['city'], $geoCountry);
         } else {
             $geoCountry = normalizeLookupCountry((string) $analysis['country']);
             logMessage($logPrefix, sprintf(

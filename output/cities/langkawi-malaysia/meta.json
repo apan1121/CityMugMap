@@ -8,7 +8,7 @@
     "place_id": "ChIJXXXEadp4TDAR_m2919txOeQ",
     "place_name": "Langkawi",
     "google_maps_uri": "https://maps.google.com/?cid=16445300703351369214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "type": "attraction",
+    "type": "city",
     "summary_updated_at": "2026-11-24T08:47:11+00:00",
     "resolved_type": "attraction",
     "decision_source": "openai",

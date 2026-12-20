@@ -1,0 +1,71 @@
+{
+    "city_key": "utah-united-states",
+    "city": "Utah",
+    "country": "United States",
+    "type": "region",
+    "lat": 39.4225192,
+    "lng": -111.714358,
+    "updated_at": "2026-12-20T08:54:08+00:00",
+    "resolved_type": "region",
+    "decision_source": "openai",
+    "decision_confidence": 0.95,
+    "decision_reason": "Utah is recognized as a state in the United States, making it a region rather than a city.",
+    "place_id": "ChIJzfkTj8drTIcRP0bXbKVK370",
+    "place_name": "Utah",
+    "google_maps_uri": "https://maps.google.com/?cid=13681736267330963007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "summary": "Utah, known as the Beehive State, is a region in the western United States celebrated for its diverse landscapes, including mountains, high plateaus, and deserts. Salt Lake City, the capital and largest city, is situated in the north-central part of the state. The region is renowned for its outdoor recreational opportunities, such as skiing in the Wasatch Mountains and exploring the national parks of the Colorado Plateau. Culturally, Utah is notable for its significant Mormon population, which has influenced its history and traditions. Visitors often experience a blend of natural beauty, outdoor adventure, and unique cultural heritage.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [
+        {
+            "title": "",
+            "url": "https://www.usa.gov/states/utah?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/utah.html?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://data.census.gov/profile/Utah?g=0400000US49&utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://data.census.gov/all?q=utah&utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.nationsonline.org/oneworld/map/USA/utah_map.htm?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.worldatlas.com/maps/united-states/utah?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.usacitymap.com/utah-state.html?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://geography.interactiveatlas.org/state-state/states-of-the-united-states/utah?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://tallypin.com/b/us-states/utah?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://standardamericanalmanac.com/state/utah/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://stateintegrity.org.uk/world/united-states/regions/utah?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://zimi.williamsoutherland.com/w/wikipedia/Utah?utm_source=openai"
+        }
+    ],
+    "summary_generated_at": "2026-12-20T08:54:20+00:00",
+    "summary_updated_at": "2026-12-20T08:54:20+00:00"
+}

@@ -48,9 +48,9 @@ final class OpenAIClient
                 '',
                 'Set the "type" field based on what the mug represents:',
                 '- "city": a standard city mug (most common case)',
-                '- "country": the mug represents an entire country, not a specific city; set city to the country name',
+                '- "country": the mug represents an entire sovereign country; set city to the country name',
                 '- "store": a specific Starbucks store or venue edition (e.g. hotel, airport, shopping mall); set venue to the store/venue name in English',
-                '- "region": a geographic region or area that is not a specific city',
+                '- "region": a state, province, territory, or other geographic region within a country; set city to its name and country to its parent country',
                 'Set "venue" to the store or venue name in English if type is "store", otherwise set it to an empty string.',
             ]),
             'input' => [

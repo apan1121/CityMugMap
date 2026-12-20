@@ -253,5 +253,25 @@
         "id": "sydney-australia-20261122-01",
         "city_key": "sydney-australia",
         "processed_at": "2026-11-22T08:57:35+00:00"
+    },
+    "IMG_0599.jpeg": {
+        "id": "nevada-usa-20261220-01",
+        "city_key": "nevada-usa",
+        "processed_at": "2026-12-20T08:53:22+00:00"
+    },
+    "IMG_0600.jpeg": {
+        "id": "vancouver-canada-20261220-01",
+        "city_key": "vancouver-canada",
+        "processed_at": "2026-12-20T08:53:42+00:00"
+    },
+    "IMG_0601.jpeg": {
+        "id": "canada-canada-20261220-01",
+        "city_key": "canada-canada",
+        "processed_at": "2026-12-20T08:53:58+00:00"
+    },
+    "IMG_0602.jpeg": {
+        "id": "utah-united-states-20261220-01",
+        "city_key": "utah-united-states",
+        "processed_at": "2026-12-20T08:54:08+00:00"
     }
 }

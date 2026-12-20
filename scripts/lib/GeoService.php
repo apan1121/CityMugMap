@@ -185,6 +185,22 @@ final class GeoService
         return $this->lookup($query);
     }
 
+    public function lookupRegion(string $region, string $country = ''): array
+    {
+        $query = trim($region . ($country !== '' ? ', ' . $country : ''));
+        $result = $this->lookup($query, ['featuretype' => 'state']);
+        $addressType = strtolower((string) ($result['raw']['addresstype'] ?? ''));
+        if (!in_array($addressType, ['state', 'region', 'province'], true)) {
+            throw new RuntimeException(sprintf(
+                'Geocoding result for %s is not a region (addresstype=%s).',
+                $query,
+                $addressType !== '' ? $addressType : 'unknown'
+            ));
+        }
+
+        return $result;
+    }
+
     /**
      * Look up the corresponding city in Google Places and return shared place
      * metadata for output/cities/{city_key}/meta.json.

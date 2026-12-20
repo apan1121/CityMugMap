@@ -8,7 +8,7 @@
     "place_id": "ChIJdZOLiiMR2jERxPWrUs9peIg",
     "place_name": "Singapore",
     "google_maps_uri": "https://maps.google.com/?cid=9833726125529626052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "type": "country",
+    "type": "city",
     "summary_updated_at": "2026-11-24T08:47:59+00:00",
     "resolved_type": "country",
     "decision_source": "openai",

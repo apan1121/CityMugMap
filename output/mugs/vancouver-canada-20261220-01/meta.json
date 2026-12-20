@@ -1,0 +1,18 @@
+{
+    "id": "vancouver-canada-20261220-01",
+    "type": "city",
+    "venue": "",
+    "google_maps_url": null,
+    "city_key": "vancouver-canada",
+    "city": "Vancouver",
+    "country": "Canada",
+    "display_name": "Vancouver",
+    "description": "This mug represents the city of Vancouver, known for its stunning landscapes and vibrant culture.",
+    "lat": 49.2608724,
+    "lng": -123.113952,
+    "source_image": "IMG_0600.jpeg",
+    "confidence": 0.9,
+    "taken_at": null,
+    "created_at": "2026-12-20T08:53:42+00:00",
+    "updated_at": "2026-12-20T08:53:42+00:00"
+}

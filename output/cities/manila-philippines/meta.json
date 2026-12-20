@@ -1,0 +1,67 @@
+{
+    "city_key": "manila-philippines",
+    "city": "Manila",
+    "country": "Philippines",
+    "type": "city",
+    "lat": 14.5904492,
+    "lng": 120.9803621,
+    "updated_at": "2026-04-06T06:32:00+00:00",
+    "resolved_type": "city",
+    "decision_source": "openai",
+    "decision_confidence": 1,
+    "decision_reason": "Manila is the capital city of the Philippines and is recognized as a city.",
+    "place_id": "ChIJi8MeVwPKlzMRH8FpEHXV0Wk",
+    "place_name": "Manila",
+    "google_maps_uri": "https://maps.google.com/?cid=7625110342878216479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "summary": "Manila, the capital of the Philippines, is a vibrant metropolis that seamlessly blends rich history with modern urban life. Established as a Spanish city in 1571, it became the nation's political, economic, and cultural center. The city is renowned for its historic district, Intramuros, a walled area that houses landmarks like Fort Santiago and the Manila Cathedral, reflecting its colonial past. Manila's strategic location along Manila Bay and the Pasig River has made it a hub for commerce and trade. Today, visitors can experience a dynamic cityscape, bustling markets, diverse culinary scenes, and a deep sense of Filipino heritage.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [
+        {
+            "title": "",
+            "url": "https://www.tourism.gov.ph/destination/national-capital-region/manila/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://wb.beijing.gov.cn/en/sister_cities/sister_cities_of_beijing/asia/asia_manila/asia_manila_city_profiles/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://app.philippines.travel/interests/manila-city?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.ebsco.com/research-starters/geography-and-cartography/manila-philippines/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0264275117305401?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/en.wikipedia.org/wiki/Manila?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.encyclopedia.com/places/asia/philippines-political-geography/manila?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://serp-p.pids.gov.ph/publication/public/view?slug=city-profile-manila-philippines&utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.lamudi.com.ph/journal/manila-city-guide/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.turismofilipinas.com/en/manila?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.expatonline.com/asia/philippines/manila/?utm_source=openai"
+        }
+    ],
+    "summary_generated_at": "2026-12-20T08:38:03+00:00",
+    "summary_updated_at": "2026-12-20T08:38:03+00:00"
+}

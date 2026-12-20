@@ -1,0 +1,71 @@
+{
+    "city_key": "nevada-usa",
+    "city": "Nevada",
+    "country": "Usa",
+    "type": "region",
+    "lat": 39.5158825,
+    "lng": -116.853722,
+    "updated_at": "2026-12-20T08:53:22+00:00",
+    "resolved_type": "country",
+    "decision_source": "openai",
+    "decision_confidence": 0.9,
+    "decision_reason": "Nevada is a state in the USA, often referred to as a region, but it is not the name of a city.",
+    "place_id": "ChIJcbTe-KEKmYARs5X8qooDR88",
+    "place_name": "Nevada",
+    "google_maps_uri": "https://maps.google.com/?cid=14935910583306589619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "summary": "Nevada, known as \"The Silver State,\" is a landlocked state in the western United States, bordered by Oregon, Idaho, Utah, Arizona, California, and the Pacific Ocean. Its capital is Carson City, while Las Vegas is the largest city and a global hub for entertainment and tourism. The state's economy is driven by mining, particularly silver and gold, as well as tourism, with attractions like the Las Vegas Strip and natural wonders such as Lake Tahoe. Nevada's diverse landscapes range from arid deserts to mountainous regions, offering a variety of outdoor activities. The state has a rich history, including its role during the Cold War as a nuclear testing site. Visitors often experience vibrant nightlife, cultural events, and unique natural sites.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [
+        {
+            "title": "",
+            "url": "https://www.usa.gov/states/nevada?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://ballotpedia.org/Nevada?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.nationsonline.org/oneworld/map/USA/nevada_map.htm?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.census.gov/quickfacts/fact/table/NV/PST040225?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.census.gov/quickfacts/nevada?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://commons.wikimedia.org/wiki/NV?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.visittheusa.com/destinations/nevada/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://please.untaint.us/?url=https%3A%2F%2Fwww.nationsonline.org%2Foneworld%2Fmap%2FUSA%2Fnevada_map.htm&utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://atlasoftheusa.com/states/nevada/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.usacitymap.com/nevada-state.html?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://usastatemaps.com/states/nevada/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://prod.gov.nv.gov/?utm_source=openai"
+        }
+    ],
+    "summary_generated_at": "2026-12-20T08:53:30+00:00",
+    "summary_updated_at": "2026-12-20T08:53:30+00:00"
+}

@@ -1,6 +1,6 @@
 {
     "id": "sabah-malaysia-20261122-01",
-    "type": "country",
+    "type": "region",
     "venue": "",
     "google_maps_url": null,
     "city_key": "sabah-malaysia",
@@ -8,8 +8,8 @@
     "country": "Malaysia",
     "display_name": "Sabah, Malaysia",
     "description": "This mug represents the region of Sabah in Malaysia.",
-    "lat": 4.5693754,
-    "lng": 102.2656823,
+    "lat": 5.4257359,
+    "lng": 117.0326392,
     "source_image": "IMG_3723.jpeg",
     "confidence": 0.9,
     "taken_at": null,

@@ -1,0 +1,71 @@
+{
+    "city_key": "vancouver-canada",
+    "city": "Vancouver",
+    "country": "Canada",
+    "type": "city",
+    "lat": 49.2608724,
+    "lng": -123.113952,
+    "updated_at": "2026-12-20T08:53:42+00:00",
+    "resolved_type": "city",
+    "decision_source": "openai",
+    "decision_confidence": 1,
+    "decision_reason": "Vancouver is a well-known city located in Canada.",
+    "place_id": "ChIJs0-pQ_FzhlQRi_OBm-qWkbs",
+    "place_name": "Vancouver",
+    "google_maps_uri": "https://maps.google.com/?cid=13515749891091067787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "summary": "Vancouver, located on the Pacific coast of British Columbia, Canada, is renowned for its stunning natural beauty, where snow-capped mountains meet the ocean. As Canada's third-largest city, it boasts a population of over 600,000 residents and is celebrated for its cultural diversity, with a significant portion of the population speaking a first language other than English. The city has a rich history, having hosted major international events such as the 2010 Winter Olympics and the 2010 Winter Paralympics. Vancouver is also set to host matches and events as part of the FIFA World Cup 2026. Visitors can experience a vibrant arts scene, diverse culinary offerings, and a commitment to sustainability, making it a top destination for travelers seeking both urban and natural experiences.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [
+        {
+            "title": "",
+            "url": "https://vancouver.ca/news-calendar/our-city.aspx?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://vancouver.ca/about-vancouver.aspx?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://geog.ubc.ca/news/about-vancouver/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.destinationvancouver.com/vancouver?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.vsb.bc.ca/international-education/vancouver?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.crbprogram.org/project/vancouver/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.knowbc.com/content/view/full/4563?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.ebsco.com/research-starters/geography-and-cartography/vancouver/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://explorevancouver.org/vancouver/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.roughguides.com/canada/vancouver/?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://travel.destinationcanada.com/en-ca/things-to-do/quick-guide-to-vancouver?utm_source=openai"
+        },
+        {
+            "title": "",
+            "url": "https://www.nationalgeographic.com/travel/article/vancouver-british-columbia?utm_source=openai"
+        }
+    ],
+    "summary_generated_at": "2026-12-20T08:53:55+00:00",
+    "summary_updated_at": "2026-12-20T08:53:55+00:00"
+}

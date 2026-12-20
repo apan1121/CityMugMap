@@ -9,9 +9,14 @@
     "place_name": "Prague",
     "google_maps_uri": "https://maps.google.com/?cid=288422856823816336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "type": "city",
-    "summary_updated_at": "2026-11-24T08:47:47+00:00",
+    "summary_updated_at": "2026-12-20T08:38:13+00:00",
     "resolved_type": "city",
     "decision_source": "openai",
     "decision_confidence": 1,
-    "decision_reason": "Prague is a well-known city and the capital of the Czech Republic."
+    "decision_reason": "Prague is a well-known city and the capital of the Czech Republic.",
+    "summary": "Prague, the capital of the Czech Republic, is renowned for its rich history, stunning architecture, and vibrant cultural scene. Situated on the Vltava River, the city boasts a well-preserved medieval Old Town, the iconic Prague Castle, and the historic Charles Bridge. Visitors often explore its charming neighborhoods, enjoy traditional Czech cuisine, and experience its lively arts and music festivals. Prague's unique blend of old-world charm and modern vibrancy makes it a captivating destination for travelers.",
+    "summary_source": "openai_web_search",
+    "summary_model": "gpt-4o-mini",
+    "summary_sources": [],
+    "summary_generated_at": "2026-12-20T08:38:13+00:00"
 }

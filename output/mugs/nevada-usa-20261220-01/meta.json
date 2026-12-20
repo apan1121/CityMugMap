@@ -1,0 +1,18 @@
+{
+    "id": "nevada-usa-20261220-01",
+    "type": "region",
+    "venue": "",
+    "google_maps_url": null,
+    "city_key": "nevada-usa",
+    "city": "Nevada",
+    "country": "Usa",
+    "display_name": "Nevada",
+    "description": "This mug represents the region of Nevada in the USA.",
+    "lat": 39.5158825,
+    "lng": -116.853722,
+    "source_image": "IMG_0599.jpeg",
+    "confidence": 0.9,
+    "taken_at": null,
+    "created_at": "2026-12-20T08:53:22+00:00",
+    "updated_at": "2026-12-20T08:53:22+00:00"
+}
